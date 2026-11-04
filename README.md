@@ -6,7 +6,7 @@
 
 I am an [AWS Hero][aws-hero] and the founder of [Betajob][betajob], a company that helps build solutions on AWS and specializes in infrastructure as code, DevOps, and reusable infrastructure components.
 
-I like getting to the core of a complex problem and eventually simplifying it so people can use it. That is how [serverless.tf](https://serverless.tf) started, and it is how I am building [compliance.tf](https://compliance.tf) now: **Terraform Compliance for Cloud-Native Enterprise. compliance.tf is my main priority.**
+I like getting to the core of a complex problem and eventually simplifying it so people can use it. That is how [serverless.tf](https://serverless.tf) started, and it is how I am building [compliance.tf](https://compliance.tf) now: **know which controls your Terraform enforces, and prove it. compliance.tf is my main priority.**
 
 ## I like
 
@@ -22,6 +22,7 @@ I like getting to the core of a complex problem and eventually simplifying it so
 - [repro-lambda](https://github.com/antonbabenko/repro-lambda) - build reproducible AWS Lambda packages for Terraform
 - [pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform) to keep Terraform projects clean and nice.
 - [deliberation](https://github.com/antonbabenko/deliberation) - get a second opinion from GPT, Gemini, Grok, and 300+ more models. Works in Claude Code, Cursor, Codex CLI, and any tool with MCP support.
+- [modules.tf](https://modules.tf) - agent skills for Claude Code and Codex that review Terraform module pull requests against the terraform-aws-modules rules, plus [mtf-facts](https://github.com/modulestf/facts), an offline CLI that reports deterministic facts about module trees.
 - [agent-plugins](https://github.com/antonbabenko/agent-plugins) - skills for AI coding agents (Claude Code, Cursor, Copilot, Gemini CLI, OpenCode, Codex) that load on demand while the agent works.
 - Remember to give a star to the [terraform-aws-devops](https://github.com/antonbabenko/terraform-aws-devops) repository for a complete list of my projects and links.
 
